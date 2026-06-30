@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中国豪宅中介品牌深度调研｜2026</title>
+  <style>
+    :root {
+      --ink:#18201e; --muted:#66706c; --paper:#f5f2eb; --card:#fffdf8;
+      --line:#dcd6c9; --green:#164b43; --green2:#237365; --gold:#b48a45;
+      --gold-soft:#eee1c8; --red:#9e4b40; --shadow:0 16px 40px rgba(28,42,38,.09);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+    a{color:var(--green2);text-decoration-thickness:1px;text-underline-offset:3px}
+    .hero{background:linear-gradient(135deg,#102f2b 0%,#184c43 64%,#235e53 100%);color:#fff;padding:76px 24px 62px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-110px;top:-185px;box-shadow:0 0 0 56px rgba(255,255,255,.025),0 0 0 112px rgba(255,255,255,.018)}
+    .wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#e1c58f;font-weight:700}
+    h1{font-family:Georgia,"Songti SC","STSong",serif;font-size:clamp(38px,6vw,68px);line-height:1.12;margin:18px 0;max-width:920px;font-weight:600}
+    .hero p{max-width:850px;font-size:18px;color:#d8e6e1;margin:0}
+    .meta{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:13px;color:#bcd0ca}
+    nav{position:sticky;top:0;z-index:10;background:rgba(245,242,235,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav .wrap{display:flex;gap:22px;overflow:auto;padding:12px 0;white-space:nowrap;font-size:13px}
+    nav a{text-decoration:none;color:#3f4946;font-weight:650}
+    main{padding:46px 0 80px}
+    section{scroll-margin-top:64px;margin:0 0 54px}
+    h2{font-family:Georgia,"Songti SC","STSong",serif;font-size:34px;line-height:1.25;margin:0 0 18px;color:#123c35}
+    h3{font-size:22px;line-height:1.35;margin:28px 0 12px;color:#173f39}
+    h4{font-size:16px;margin:18px 0 8px;color:#273b36}
+    .lede{font-size:18px;color:#46514d;max-width:960px}
+    .grid{display:grid;gap:18px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+    .kpi{font-family:Georgia,"Songti SC",serif;color:var(--green);font-size:32px;line-height:1.1;margin:8px 0}
+    .label{font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:750;text-transform:uppercase}
+    .small{font-size:13px;color:var(--muted)}
+    .callout{border-left:4px solid var(--gold);background:#faf5ea;border-radius:0 12px 12px 0;padding:18px 20px;margin:20px 0}
+    .verdict{background:#143f38;color:#f8f5ec;border-radius:18px;padding:28px;box-shadow:var(--shadow)}
+    .verdict h3{color:#f0d39a;margin-top:0}
+    .verdict p,.verdict li{color:#dae8e4}
+    .tag{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:750;margin:2px 6px 2px 0;background:var(--gold-soft);color:#6e5224}
+    .tag.green{background:#dcece8;color:#185447}.tag.gray{background:#e9ebe8;color:#4e5c58}.tag.red{background:#f4dfdb;color:#88463d}
+    ul,ol{padding-left:1.25em} li{margin:.42em 0}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
+    table{border-collapse:collapse;width:100%;min-width:900px;font-size:14px}
+    th,td{padding:15px 14px;border-bottom:1px solid #e8e2d7;vertical-align:top;text-align:left}
+    th{position:sticky;top:0;background:#17483f;color:#fff;font-size:12px;letter-spacing:.05em;z-index:1}
+    tr:last-child td{border-bottom:0}
+    .rating{font-weight:800;color:var(--green)}
+    .brand{background:var(--card);border:1px solid var(--line);border-radius:20px;margin:22px 0;overflow:hidden;box-shadow:var(--shadow)}
+    .brand-head{display:grid;grid-template-columns:1.2fr 2fr;gap:22px;background:linear-gradient(120deg,#f0e7d7,#fffdf8);padding:26px 28px;border-bottom:1px solid var(--line)}
+    .brand-name{font-family:Georgia,"Songti SC",serif;font-size:32px;color:#143f38;line-height:1.2}
+    .brand-body{padding:26px 28px}
+    .columns{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .evidence{background:#f2f6f4;border:1px solid #d9e5e1;border-radius:12px;padding:16px 18px}
+    .boundary{background:#fbefec;border:1px solid #ead1cb;border-radius:12px;padding:16px 18px}
+    .mode{font-weight:800;color:var(--green);font-size:17px}
+    .flow{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;align-items:stretch;margin:24px 0}
+    .flow div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center;font-size:13px;position:relative}
+    .flow strong{display:block;color:var(--green);font-size:15px;margin-bottom:6px}
+    .flow div:not(:last-child):after{content:"→";position:absolute;right:-11px;top:39%;z-index:2;color:var(--gold);font-weight:900}
+    .rank{display:flex;gap:16px;align-items:flex-start;margin:18px 0}
+    .num{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-weight:800}
+    .sources{font-size:13px;color:#4f5a56}
+    .sources li{padding:5px 0}
+    footer{border-top:1px solid var(--line);padding:28px 0 50px;color:var(--muted);font-size:13px}
+    @media(max-width:860px){.grid-3,.grid-2,.columns,.brand-head{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,1fr)}.flow div:after{display:none}.hero{padding-top:54px}.wrap{width:min(calc(100% - 28px),1180px)}}
+    @media print{nav{display:none}.hero{padding:40px 0;background:#143f38!important}.wrap{width:94%}.card,.brand,.table-wrap{box-shadow:none;break-inside:avoid}.brand{break-inside:auto}section{break-before:auto}.sources a{color:#111}body{background:white}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Luxury Residential Brokerage Research</div>
+      <h1>中国豪宅中介品牌深度调研</h1>
+      <p>谁真正把豪宅经纪做得好、分别是什么品牌、为什么能做好——按内地本地交易、香港/大湾区、国际超豪宅和开发商项目代理四种模式拆解。</p>
+      <div class="meta"><span>研究日期：2026-06-30</span><span>核心市场：中国内地；香港与全球作为跨境参照</span><span>证据优先级：年报/官网/官方数据库 ＞ 行业研究 ＞ 媒体</span></div>
+    </div>
+  </header>
+
+  <nav><div class="wrap">
+    <a href="#summary">结论</a><a href="#method">口径</a><a href="#market">市场判断</a><a href="#matrix">品牌矩阵</a><a href="#brands">品牌详解</a><a href="#why">成功机制</a><a href="#choose">场景选择</a><a href="#lessons">经营启示</a><a href="#sources">来源</a>
+  </div></nav>
+
+  <main class="wrap">
+    <section id="summary">
+      <h2>先说结论</h2>
+      <p class="lede">没有一个品牌在所有豪宅场景里都“最好”。真正合理的答案是：不同品牌分别占据豪宅交易价值链中的不同制高点。</p>
+      <div class="grid grid-3">
+        <article class="card"><div class="label">内地垂直豪宅</div><div class="kpi">丽兹行</div><p>是本次研究中定位最纯粹的本土豪宅经纪品牌。优势不是全国规模，而是高端房源密度、团队协同、顾问筛选、隐私与专属体验。</p></article>
+        <article class="card"><div class="label">内地交易基础设施</div><div class="kpi">链家 / 贝壳</div><p>不是纯豪宅品牌，但在真房源、数据、跨店协作、线上展示、资金和交易流程上形成规模壁垒，适合提升高价二手房的成交确定性。</p></article>
+        <article class="card"><div class="label">香港 / 大湾区</div><div class="kpi">中原地产</div><p>强项是香港市场的社区密度、成交数据库、按揭估值等综合服务，以及内地—香港客户和项目之间的跨区域连接。</p></article>
+        <article class="card"><div class="label">国际超豪宅曝光</div><div class="kpi">苏富比国际地产</div><p>真正出售的是全球奢侈品牌背书、国际转介网络和高净值买家可见度，尤其适合稀缺、故事性强、需要全球买家的资产。</p></article>
+        <article class="card"><div class="label">开发商高端项目</div><div class="kpi">第一太平戴维斯</div><p>更擅长从项目定位、研究、销售顾问到资产和物业管理的全链条服务，适合高端新盘、品牌住宅和国际项目。</p></article>
+        <article class="card"><div class="label">家族 / 跨资产顾问</div><div class="kpi">莱坊</div><p>优势在私人办公室、家族办公室协同、跨国住宅和商业资产组合、场外机会与研究能力，不追求大众二手房流量。</p></article>
+      </div>
+      <div class="callout"><strong>一句话判断：</strong>如果问题是“谁最像中国本土的专业豪宅经纪”，答案偏向丽兹行；如果问题是“谁能把高价二手房交易做得最标准、最有流动性”，答案偏向链家/贝壳；如果是香港与大湾区看中原；国际超豪宅看苏富比国际地产；开发商与家族资产服务看第一太平戴维斯、莱坊。</div>
+    </section>
+
+    <section id="method">
+      <h2>研究口径：什么叫“豪宅做得好”</h2>
+      <p>公开市场没有一份覆盖全国、按豪宅成交额审计的经纪公司排行榜。品牌一般也不单独披露“3000万元以上住宅成交额”。因此，本报告不制造伪精确排名，而以六项可观察能力判断。</p>
+      <div class="flow">
+        <div><strong>房源</strong>核心豪宅盘覆盖、独家与场外资源</div>
+        <div><strong>客户</strong>高净值客户池、转介绍和全球分发</div>
+        <div><strong>顾问</strong>专业门槛、年资、知识和协作机制</div>
+        <div><strong>交易</strong>核验、定价、税法、资金与交割</div>
+        <div><strong>品牌</strong>信任、隐私、审美和内容影响力</div>
+        <div><strong>组织</strong>数据、系统、培训和跨区域复制</div>
+      </div>
+      <div class="grid grid-2">
+        <div class="card"><h3>本报告所称“豪宅”</h3><p>不是全国统一总价线，而是所在城市的高端/顶端住宅。内地一线城市重点观察总价1000万元以上，核心判断更偏向3000万元以上及亿元级资产；国际部分重点观察 US$10m+ 的 super-prime 市场。</p></div>
+        <div class="card"><h3>证据边界</h3><p>贝壳GTV、苏富比全球成交额和各集团员工/门店数均用于证明网络或基础设施规模，<strong>不等于中国豪宅成交额</strong>。丽兹行的人员与服务数字主要来自公司官网，未见独立审计的豪宅份额。</p></div>
+      </div>
+    </section>
+
+    <section id="market">
+      <h2>市场判断：豪宅经纪为什么与普通经纪不同</h2>
+      <div class="grid grid-3">
+        <div class="card"><div class="label">供给高度集中</div><div class="kpi">约 70%</div><p>中指研究院称，2025年上海5000万元以上新房成交量约占其统计25城同档市场七成。机会向少数城市、板块和项目高度集中。</p></div>
+        <div class="card"><div class="label">总市场分化</div><div class="kpi">稀缺 ≠ 普涨</div><p>高端新房热销不代表所有二手豪宅都好卖。非核心地段、产品老化、挂牌失真和持有成本高的资产，去化难度仍然很大。</p></div>
+        <div class="card"><div class="label">成交的核心瓶颈</div><div class="kpi">信任 + 匹配</div><p>豪宅买家更少、需求更个性化、隐私要求更高。决定成交的常常不是曝光量，而是可信房源、精准买家与复杂交易执行。</p></div>
+      </div>
+      <h3>豪宅中介真正出售的不是“带看”，而是四种稀缺资源</h3>
+      <ol>
+        <li><strong>信息压缩：</strong>从大量不透明房源里筛出值得看的少数标的，给出可比较的真实价格和交易历史。</li>
+        <li><strong>信任代理：</strong>在高金额、低频、隐私敏感的决策中，代替客户完成尽调、谈判、风险排查和多方协调。</li>
+        <li><strong>稀缺连接：</strong>把不公开挂牌的业主、非公开买家、家办、开发商、银行、律师和税务顾问连接起来。</li>
+        <li><strong>资产叙事：</strong>把房屋从“面积×单价”转化为地段稀缺性、建筑价值、生活方式和全球资产配置故事。</li>
+      </ol>
+    </section>
+
+    <section id="matrix">
+      <h2>六个主榜品牌能力矩阵</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>品牌</th><th>品牌/模式</th><th>豪宅专注</th><th>内地本地存量房</th><th>高端新盘/顾问</th><th>跨境与全球分发</th><th>数据与交易标准</th><th>最适合的场景</th></tr></thead>
+        <tbody>
+          <tr><td><strong>丽兹行 LANDZ</strong></td><td>本土垂直豪宅经纪</td><td class="rating">极强</td><td class="rating">强（核心城市）</td><td class="rating">强</td><td>中</td><td>中强</td><td>北京/上海/深圳高端二手、别墅、四合院及高净值买方顾问</td></tr>
+          <tr><td><strong>链家 / 贝壳</strong></td><td>直营经纪品牌 + 开放平台</td><td>中</td><td class="rating">极强</td><td class="rating">强</td><td>中弱</td><td class="rating">极强</td><td>需要真房源、广覆盖、交易安全和成交效率的高价存量房</td></tr>
+          <tr><td><strong>中原地产</strong></td><td>大中华区综合地产代理</td><td class="rating">强</td><td>强（城市差异大）</td><td class="rating">强</td><td class="rating">强</td><td class="rating">强</td><td>香港豪宅、深港联动、按揭估值与区域综合服务</td></tr>
+          <tr><td><strong>Sotheby's International Realty</strong></td><td>全球豪宅特许网络</td><td class="rating">极强</td><td>弱（中国本地）</td><td>中强</td><td class="rating">极强</td><td>强（全球营销）</td><td>US$10m+、稀缺物业、国际买家与全球品牌曝光</td></tr>
+          <tr><td><strong>Savills</strong></td><td>全球地产专业服务</td><td class="rating">强</td><td>中弱</td><td class="rating">极强</td><td class="rating">强</td><td class="rating">强</td><td>开发商高端项目、品牌住宅、国际住宅、租赁与资产管理</td></tr>
+          <tr><td><strong>Knight Frank</strong></td><td>私营全球地产顾问</td><td class="rating">极强</td><td>中弱</td><td class="rating">强</td><td class="rating">极强</td><td class="rating">强</td><td>家族办公室、场外交易、跨资产组合和国际置业</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">注：以上为相对能力判断，不是成交额排名。“贝壳”是平台，“链家”是其自营经纪品牌；两者不可简单当成同一经纪品牌。</p>
+    </section>
+
+    <section id="brands">
+      <h2>品牌逐一拆解：它们为什么做得好</h2>
+
+      <article class="brand">
+        <div class="brand-head"><div><div class="brand-name">01 丽兹行 LANDZ</div><p class="mode">最清晰的本土垂直豪宅模式</p><span class="tag green">高端二手</span><span class="tag green">别墅/四合院</span><span class="tag">私属顾问</span></div><div><strong>核心判断：</strong>丽兹行并不是靠“大众流量里筛豪宅”，而是让房源、客户、顾问、培训和品牌表达都围绕豪宅设计。这种纯度，是其最重要的竞争壁垒。</div></div>
+        <div class="brand-body">
+          <div class="columns">
+            <div><h3>可核验证据</h3><div class="evidence"><ul><li>官网公司介绍称服务国内及海外不动产，为高净值顾客提供交易为核心的全流程方案，并披露北京、上海、深圳及1500余名豪宅顾问。</li><li>北京顾问页展示社区、板块、别墅/四合院、法律顾问等能力标签，以及带看和委托指标；官网提出“一名顾问即可看遍全城豪宅”。</li><li>顾问招聘要求统招本科，岗位职责包含市场数据与政策解读、产品对比、法律法规咨询、谈判及合同签署。</li><li>服务页公开强调银行资金监管、客户隐私、团队协同；北京页面披露120个团队协作匹配。</li></ul></div></div>
+            <div><h3>为什么有效</h3><ol><li><strong>品类专注带来知识密度。</strong>顾问不用同时服务刚需、租赁和豪宅，能够更深地掌握核心盘、业主关系和真实成交逻辑。</li><li><strong>“单一接口 + 后台协同”。</strong>客户只对接一名顾问，后台由多团队找房，既保留高端服务感，又提高供给覆盖。</li><li><strong>顾问被产品化。</strong>学历、培训、能力标签、社区专长和服务承诺把“个人销售”转化为可识别的专业服务。</li><li><strong>把隐私当产品。</strong>不拿客户做宣传、资金监管、专属顾问等表达，直接回应高净值客户的核心顾虑。</li><li><strong>品牌语言一致。</strong>官网、APP、顾问页、楼盘页都围绕豪宅，避免大众房源稀释品牌心智。</li></ol></div>
+          </div>
+          <div class="boundary"><strong>能力边界：</strong>公开材料中未见经审计的豪宅成交额或市场份额；官网“公司介绍”只列北京、上海、深圳，但网站导航和广州站已上线，城市口径存在不一致。广州页面当前房源与栏目丰富度也明显低于京沪。结论应是“垂直模式清晰”，不是“已证明全国第一”。</div>
+        </div>
+      </article>
+
+      <article class="brand">
+        <div class="brand-head"><div><div class="brand-name">02 链家 / 贝壳</div><p class="mode">豪宅成交的基础设施型强者</p><span class="tag green">真房源</span><span class="tag">ACN协作</span><span class="tag">VR/交易中心</span></div><div><strong>核心判断：</strong>链家不是纯豪宅品牌，贝壳也不是单一中介品牌；但它们在数据、房源真实性、协作和交割上的系统能力，能显著提高高价存量房的匹配效率与交易确定性。</div></div>
+        <div class="brand-body">
+          <div class="columns">
+            <div><h3>可核验证据</h3><div class="evidence"><ul><li>贝壳2025年报披露：平台促成超过560万笔住房交易，GTV为3.1833万亿元；以上是全品类数据，不是豪宅数据。</li><li>截至2025年底，链家有超过9万名活跃经纪人与约4900家活跃门店；贝壳平台连接278个非链家品牌、约5.3万家活跃门店和35.4万余名活跃经纪人。</li><li>“楼盘字典”覆盖约3.03亿套物业，以楼栋、楼层、房间和历史交易数据支持房源核验、估值和匹配。</li><li>年报明确列出ACN合作网络、VR看房、支付与资金托管、产权核验、线上线下交易服务中心等基础设施。</li></ul></div></div>
+            <div><h3>为什么有效</h3><ol><li><strong>最大优势是流动性。</strong>高价房源买家池很窄，网络越大，跨店跨品牌找到合适买家的概率越高。</li><li><strong>数据降低信息风险。</strong>真实房源、历史成交、社区配套和VR展示可以减少无效带看，并改善定价讨论。</li><li><strong>ACN把个人关系变成合作网络。</strong>房源录入、维护、买方服务、带看、谈判可由不同角色分工，不必由一个经纪人掌握所有资源。</li><li><strong>交割能力可复制。</strong>资金、产权、合同、税费和交易中心对高金额交易尤其重要。</li><li><strong>线上线下一体化。</strong>全国用户入口和线下门店互相导流，适合需要广覆盖的业主。</li></ol></div>
+          </div>
+          <div class="boundary"><strong>能力边界：</strong>品牌和经纪人数量巨大也意味着服务方差更大。豪宅客户仍需筛选真正熟悉目标板块、能处理隐私和复杂谈判的高端团队。平台规模不能直接证明豪宅服务体验优于垂直精品机构。</div>
+        </div>
+      </article>
+
+      <article class="brand">
+        <div class="brand-head"><div><div class="brand-name">03 中原地产 Centaline</div><p class="mode">香港深度与大中华网络型强者</p><span class="tag green">香港豪宅</span><span class="tag">大湾区</span><span class="tag">数据/按揭/估值</span></div><div><strong>核心判断：</strong>中原的价值不是“看起来更奢华”，而是长期社区密度、香港市场交易数据、综合地产服务和跨区域资源调配。</div></div>
+        <div class="brand-body">
+          <div class="columns">
+            <div><h3>可核验证据</h3><div class="evidence"><ul><li>集团官网将中原地产列为旗舰品牌，并列出利嘉阁、宝原等集团品牌，以及测量估价、按揭代理、资产管理和数据整合等业务。</li><li>集团官网当前页面披露39个城市公司、业务辐射百余城、逾2000家分店和近4万名员工；页面没有清晰统计日期，宜视为公司口径而非实时审计值。</li><li>中原数据页面持续发布CCL指数、分区指数、最新成交和屋苑历史价格，并解释指数反映的签约时间窗口。</li><li>2025年山顶南区市场页面显示，中原能够按豪宅区、总价档和一二手结构组织细颗粒度研究。</li></ul></div></div>
+            <div><h3>为什么有效</h3><ol><li><strong>社区密度和长期关系。</strong>豪宅成交依赖对少量核心屋苑、街区和业主的长期覆盖，香港高密度门店模式具有优势。</li><li><strong>数据即品牌资产。</strong>CCL和成交数据库让中原不仅是经纪公司，也是市场信息入口。</li><li><strong>交易配套完整。</strong>按揭、估值、物业管理和数据服务降低跨环节协调成本。</li><li><strong>内地—香港连接。</strong>对大湾区客户、跨境置业和港资开发商项目更有自然优势。</li><li><strong>强本地化。</strong>长期采取城市和地区团队经营，能适应不同城市的房源结构和交易规则。</li></ol></div>
+          </div>
+          <div class="boundary"><strong>能力边界：</strong>中原不是豪宅专营品牌，内地各城市的网点、组织状态和服务强度差异可能很大；集团官网规模数据的时间口径不清。真正选用时应核验目标城市、目标豪宅板块的具体团队和近12个月成交，而不能只看集团牌子。</div>
+        </div>
+      </article>
+
+      <article class="brand">
+        <div class="brand-head"><div><div class="brand-name">04 Sotheby's International Realty</div><p class="mode">国际超豪宅品牌与全球分发</p><span class="tag green">Super-prime</span><span class="tag">全球转介</span><span class="tag">奢侈品牌叙事</span></div><div><strong>核心判断：</strong>它最强的不是本地过户，而是把稀缺物业放进全球高端买家、经纪人和媒体的分发网络中，并用统一的奢侈品牌语言提高卖方信任与资产可见度。</div></div>
+        <div class="brand-body">
+          <div class="columns">
+            <div><h3>可核验证据</h3><div class="evidence"><ul><li>品牌官方披露2025年全球成交额US$1824亿，同比增长近16%；网络超过1100个办公室，覆盖86个国家和地区。</li><li>美国2025年成交额同比增长9.3%，官方将其与全美市场2.6%的增长作比较。</li><li>《2025 Luxury Outlook》主要吸收全球US$10m+交易顾问的观察，并结合私人银行、财富迁移与代际财富研究。</li></ul></div></div>
+            <div><h3>为什么有效</h3><ol><li><strong>品牌直接筛选客群。</strong>苏富比名称天然与艺术、收藏和高净值生活方式相连，降低陌生卖方的信任成本。</li><li><strong>全球买家池。</strong>超豪宅的合适买家可能不在本地，国际转介网络比单城曝光更重要。</li><li><strong>高质量内容与视觉。</strong>摄影、视频、编辑式文案和全球报告把物业包装成可收藏的稀缺资产。</li><li><strong>超高端专业社群。</strong>US$10m+顾问之间共享买家与趋势信息，更接近全球财富流动。</li><li><strong>品牌一致性。</strong>卖方购买的是国际标准的呈现和曝光，而非单个经纪人的朋友圈。</li></ol></div>
+          </div>
+          <div class="boundary"><strong>能力边界：</strong>其网络以特许经营为主，不同国家与办公室的本地执行质量会有差异。对中国内地物业，产权、税务、获客合规和交割仍需强本地合作方；全球成交额也不能等同于中国业务或全部US$10m+成交。</div>
+        </div>
+      </article>
+
+      <article class="brand">
+        <div class="brand-head"><div><div class="brand-name">05 第一太平戴维斯 Savills</div><p class="mode">高端项目与专业服务全链条</p><span class="tag green">项目代理</span><span class="tag">品牌住宅</span><span class="tag">资产管理</span></div><div><strong>核心判断：</strong>Savills的优势不在街边门店，而在于服务开发商和机构客户的研究、定位、营销、销售与后续管理能力，并把本地项目接入国际住宅网络。</div></div>
+        <div class="brand-body">
+          <div class="columns">
+            <div><h3>可核验证据</h3><div class="evidence"><ul><li>中国官网列出住宅销售、国际住宅、Savills Residence、综合销售与咨询、估值、项目和资产管理等服务。</li><li>官网披露全球700多个办公室、4.2万余名员工；中国18个办公室、9000余名员工。</li><li>持续发布上海住宅、服务式公寓、品牌住宅和全球核心城市住宅研究，表明其“研究—顾问—销售”一体化能力。</li></ul></div></div>
+            <div><h3>为什么有效</h3><ol><li><strong>先参与产品，再参与销售。</strong>越早介入项目定位、户型、定价和客群，越能提高高端项目的市场匹配度。</li><li><strong>开发商关系深。</strong>商业、估值、资本市场与物业管理业务帮助建立长期B端信任。</li><li><strong>全球项目与买家互联。</strong>适合跨国新盘、品牌住宅和海外资产配置。</li><li><strong>研究形成决策权威。</strong>专业报告能吸引开发商、高净值客户和机构投资者，而非只依赖广告线索。</li><li><strong>全生命周期收入。</strong>从顾问、销售到租赁和管理，客户关系不因一次成交结束。</li></ol></div>
+          </div>
+          <div class="boundary"><strong>能力边界：</strong>全球办公室和员工数是综合地产服务规模，不是豪宅成交量。对中国城市的普通二手豪宅，它的房源密度、门店覆盖和即时带看效率通常不如本土大型经纪网络。</div>
+        </div>
+      </article>
+
+      <article class="brand">
+        <div class="brand-head"><div><div class="brand-name">06 莱坊 Knight Frank</div><p class="mode">私人办公室与家族资产顾问模式</p><span class="tag green">Private Office</span><span class="tag">场外交易</span><span class="tag">家办协同</span></div><div><strong>核心判断：</strong>莱坊的豪宅能力来自“一个入口管理多地、多品类不动产”的私人客户模式，强调保密、场外机会、家办合作和全球研究，而不是大众获客。</div></div>
+        <div class="brand-body">
+          <div class="columns">
+            <div><h3>可核验证据</h3><div class="evidence"><ul><li>中国官网披露全球六大洲50多个市场、逾600个办公室和2.15万余名专业人士；大中华区覆盖香港、北京、上海、广州、深圳、台北和澳门。</li><li>Private Office 2025材料强调单一联系人、场外购买、跨国家和跨资产服务，并在香港和新加坡设代表。</li><li>Private Office材料称其与全球39%的亿万富豪存在客户关系，并有11,500个UHNW个人关系；该数字为公司自述，未在材料中给出外部审计方法。</li><li>《The Wealth Report》将私人资本、核心物业、家族办公室和全球财富趋势连接起来。</li></ul></div></div>
+            <div><h3>为什么有效</h3><ol><li><strong>单一可信入口。</strong>高净值客户不希望管理多个国家的大量中介，Private Office提供统一协调。</li><li><strong>场外机会与保密。</strong>真正稀缺的顶级资产往往不公开挂牌，长期私人关系比流量更重要。</li><li><strong>跨资产能力。</strong>家庭住宅、度假屋、商业物业、融资、估值和出售可放在同一资产组合中考虑。</li><li><strong>家办和私人银行语言。</strong>服务围绕资产配置与风险，而不是只讲户型和单价。</li><li><strong>研究驱动顾问。</strong>全球价格、财富迁移和投资趋势让顾问更接近客户的财务决策框架。</li></ol></div>
+          </div>
+          <div class="boundary"><strong>能力边界：</strong>其价值主要出现在超高净值、跨国和跨资产场景。对于需要大量本地存量房源、频繁带看和社区即时信息的内地客户，不一定比本地头部经纪更高效。亿万富豪客户关系数据也应视为公司口径。</div>
+        </div>
+      </article>
+    </section>
+
+    <section id="why">
+      <h2>归根到底：豪宅做得好的七个共同机制</h2>
+      <div class="rank"><div class="num">1</div><div><h3>选定一种“豪宅制胜方式”，而不是面面俱到</h3><p>丽兹行选择垂直专业，贝壳选择交易基础设施，中原选择区域密度，苏富比选择全球奢侈品牌，Savills选择项目全链条，莱坊选择私人资产顾问。每个强品牌都有清晰的主战场。</p></div></div>
+      <div class="rank"><div class="num">2</div><div><h3>先控制高质量供给，再谈获客</h3><p>普通经纪可用大量信息流获客，豪宅不行。核心盘的真实房源、业主信任、独家委托、钥匙和场外机会，决定顾问是否有资格进入买家的候选名单。</p></div></div>
+      <div class="rank"><div class="num">3</div><div><h3>高端服务必须是团队产品</h3><p>顶尖个人经纪很重要，但无法覆盖市场数据、影像、法律税务、按揭、海外转介和交割。成熟机构让前台保持一对一，后台实现多人协作。</p></div></div>
+      <div class="rank"><div class="num">4</div><div><h3>专业性要被看见、被验证</h3><p>学历并不等于成交能力，但顾问年资、板块专长、代表成交、培训认证、市场报告和客户评价能降低客户选择成本。丽兹行的顾问标签、贝壳的数据记录、莱坊和Savills的研究都在做这件事。</p></div></div>
+      <div class="rank"><div class="num">5</div><div><h3>隐私不是礼貌，是产品功能</h3><p>不公开身份、控制看房人、审查购买能力、场外营销、文件和资金安全，是豪宅客户愿意支付高佣金的重要原因。</p></div></div>
+      <div class="rank"><div class="num">6</div><div><h3>内容不是“拍漂亮视频”，而是建立资产解释权</h3><p>真正有效的内容包括板块供需、同类成交、产品稀缺性、建筑与设计、持有成本、税务和全球比较。内容的目标是让客户相信该机构能判断价值，而非只会制造曝光。</p></div></div>
+      <div class="rank"><div class="num">7</div><div><h3>高净值客户经营以转介绍和生命周期为中心</h3><p>一次豪宅交易可能延伸到租赁、装修、物业管理、海外置业、子女居住、商业物业和资产出售。服务越完整，获客成本越低，客户终身价值越高。</p></div></div>
+    </section>
+
+    <section id="choose">
+      <h2>按实际需求选品牌</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>需求</th><th>优先候选</th><th>为什么</th><th>必须再核验</th></tr></thead>
+        <tbody>
+          <tr><td>北京/上海/深圳购买或出售3000万+二手豪宅</td><td>丽兹行 + 链家高端团队</td><td>前者重豪宅专注与私属体验，后者重真房源、买家覆盖与交割</td><td>目标小区近12个月成交、顾问代表交易、真实买家池、独家委托规则</td></tr>
+          <tr><td>北京别墅、四合院等非标资产</td><td>丽兹行资深专项顾问</td><td>官网顾问体系明确区分四合院、别墅、法律等专长</td><td>产权历史、改扩建、共有权、租约、文保及交易资格</td></tr>
+          <tr><td>上海高端新盘或开发商项目</td><td>Savills / 项目指定代理 + 本地高端经纪</td><td>项目定位和国际营销需要专业顾问，买方覆盖仍需要本地网络</td><td>该项目是否真实受托、销售代理权限、渠道佣金和客户归属</td></tr>
+          <tr><td>香港山顶、南区、半山或大湾区联动</td><td>中原地产；同时比较美联/利嘉阁具体团队</td><td>高密度社区团队、成交数据、按揭估值与深港客户连接</td><td>具体分行近12个月豪宅成交，不能只看集团品牌</td></tr>
+          <tr><td>全球稀缺住宅，需要国际买家</td><td>Sotheby's International Realty</td><td>全球豪宅品牌、转介网络和高端内容分发</td><td>当地加盟办公室质量、全球营销计划、买家渠道是否真实可执行</td></tr>
+          <tr><td>家族多地住宅与商业资产组合</td><td>Knight Frank Private Office / Savills</td><td>单一联系人、家办协同、估值、融资、收购与处置的跨资产能力</td><td>服务费用、利益冲突、当地牌照、税务与法律顾问边界</td></tr>
+        </tbody>
+      </table></div>
+      <div class="verdict"><h3>挑中介时，品牌只占一半</h3><p>真正应该面试的是“品牌 + 城市 + 板块 + 具体顾问/团队”。要求候选方用可验证材料回答：近12个月在目标板块成交了什么、掌握多少真实买家、如何定价、如何保护隐私、如何分工、失败案例是什么、何时建议降价或不交易。豪宅经纪的服务方差，往往大于品牌之间的平均差异。</p></div>
+    </section>
+
+    <section id="lessons">
+      <h2>如果要经营一个豪宅中介品牌，可直接借鉴什么</h2>
+      <div class="grid grid-2">
+        <div class="card"><h3>产品层</h3><ul><li>只选2—3个城市、10—20个核心板块，建立“楼盘百科 + 业主关系 + 成交数据库”。</li><li>设计私密委托、公开委托、场外出售三种产品，而不是所有房源同一种发布方式。</li><li>给卖方交付定价报告、竞品矩阵、营销节奏和周度反馈，而非只报带看量。</li></ul></div>
+        <div class="card"><h3>组织层</h3><ul><li>前台一名主顾问，后台配置房源、买方、内容、交易、法税与跨境支持。</li><li>用佣金规则奖励协作，避免顾问囤房源、囤客户。</li><li>把板块考试、交易风险、谈判和高净值沟通做成可复训认证。</li></ul></div>
+        <div class="card"><h3>品牌与内容层</h3><ul><li>少做泛流量房源搬运，多做真实成交复盘、资产比较和建筑/生活方式研究。</li><li>建立统一的摄影、视频、平面图、文案和隐私审查标准。</li><li>用季度豪宅报告建立解释权，但明确数据口径，避免虚假“第一”。</li></ul></div>
+        <div class="card"><h3>客户层</h3><ul><li>把银行、律所、税务、家办、开发商、设计与物业服务纳入合作网络。</li><li>建立转介绍和家庭账户制，围绕买卖、租赁、装修、海外与下一代需求持续服务。</li><li>把客户资格审查、保密协议和看房安全写入标准流程。</li></ul></div>
+      </div>
+      <h3>不建议照搬的做法</h3>
+      <ul><li>不要把“豪宅”只理解成高总价房源标签；没有顾问、服务与内容体系，品牌很快会被稀释。</li><li>不要只追求豪华门店和视觉包装；真实房源与真实买家才是底层资产。</li><li>不要用全球网络或集团总GTV替代本地豪宅成交证明。</li><li>不要过度依赖明星经纪人；必须把客户、房源和交易知识沉淀到组织系统里。</li></ul>
+    </section>
+
+    <section id="sources">
+      <h2>主要公开来源与证据说明</h2>
+      <ol class="sources">
+        <li><a href="https://www.cih-index.com/news/2026-02-04/54263190.html">中指研究院：2025上海5000万元以上豪宅市场洞察</a>——用于市场集中度背景，不用于经纪品牌排名。</li>
+        <li><a href="https://sh.lizihang.com/aboutus.html">丽兹行官网：公司介绍</a>；<a href="https://mbj.lizihang.com/adviser">北京豪宅顾问页</a>——用于品牌定位、顾问规模、职责、团队和服务主张；均属公司自述。</li>
+        <li><a href="https://investors.ke.com/static-files/1ff4a68f-f802-4116-94eb-4f457f396c98">贝壳2025年年报</a>；<a href="https://investors.ke.com/news-releases/news-release-details/ke-holdings-inc-announces-fourth-quarter-and-fiscal-year-2025">贝壳2025年度业绩</a>——用于平台GTV、交易数、门店/经纪人、楼盘字典、ACN及交易基础设施。</li>
+        <li><a href="https://hk.centanet.com/info/zh-cn/%E9%9B%86%E5%9B%A2%E6%80%BB%E8%A7%88">中原集团总览</a>；<a href="https://hk.centanet.com/findproperty/en/centadata">中原数据 CentaData / CCL</a>——用于集团业务结构、网络和数据能力；集团规模数字统计日期不清。</li>
+        <li><a href="https://hk.centanet.com/info/zh-cn/property-news/%E5%9C%B0%E4%BA%A7%E6%96%B0%E9%97%BB/%E5%B1%B1%E9%A1%B6%E5%8D%97%E5%8C%BA2025%E5%B9%B4%E4%B8%80%E4%BA%8C%E6%89%8B%E5%B8%82%E5%9C%BA%E5%BD%95174%E5%AE%97%E4%B9%B0%E5%8D%96%E6%88%90%E4%BA%A4-%E6%B6%89%E8%B5%84198.88%E4%BA%BF%E5%85%83-%E5%90%8C%E5%88%9B4%E5%B9%B4%E6%96%B0%E9%AB%98-%E4%B8%AD%E5%8E%9F%E4%BD%95%E5%85%86%E6%A3%A0%EF%BC%9A%E9%A2%84%E6%B5%8B2026%E5%B9%B4-%E8%B6%85%E7%BA%A7%E8%B1%AA%E5%AE%85%E5%B9%B4-%E7%83%AD%E5%8A%BF%E5%BB%B6%E7%BB%AD-%E6%A5%BC%E4%BB%B7%E7%9C%8B%E5%8D%8710/188794">中原地产：2025山顶南区豪宅市场</a>——用于观察其豪宅市场研究颗粒度，不等于其成交市场份额。</li>
+        <li><a href="https://press.sothebysrealty.com/the-sothebys-international-realty-brand-outpaces-the-industry-tripling-the-us-sales-volume-growth-average/?lang=eng">Sotheby's International Realty：2025全球成交额与网络规模</a>；<a href="https://press.sothebysrealty.com/sothebys-international-realty-releases-2025-luxury-outlook-report-identifying-emerging-trends-for-high-end-real-estate-market/?lang=eng">2025 Luxury Outlook</a>。</li>
+        <li><a href="https://en.savills.com.cn/">Savills China官网</a>——用于中国和全球网络、住宅销售、国际住宅、综合顾问及品牌住宅研究能力。</li>
+        <li><a href="https://www.knightfrank.com.cn/">莱坊中国官网</a>；<a href="https://www.knightfrank.com/global-assets/global-website/private-office/private-office-brochure_2025.pdf">Knight Frank Private Office 2025</a>——用于全球网络、私人办公室、场外与家办模式；客户关系数字为公司材料口径。</li>
+      </ol>
+      <div class="callout"><strong>审慎说明：</strong>本报告是公开资料研究，不构成具体物业交易、投资、税务或法律建议。豪宅业务高度依赖城市、板块与具体顾问，任何合作前都应核验执业资质、近年成交、委托授权、佣金分配、利益冲突与资金监管安排。</div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">中国豪宅中介品牌深度调研 · 公开资料版 · 2026-06-30</div></footer>
+</body>
+</html>
